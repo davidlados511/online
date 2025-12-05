@@ -1,0 +1,46 @@
+/* App.css Chat GPT jóvoltábó készült :) */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #121212;
+  color: white;
+}
+
+.status-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.status-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 60px;
+  border-radius: 20px;
+  font-size: 2.5rem;
+  font-weight: bold;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  transition: all 0.3s ease;
+}
+
+.status-card.online {
+  background: linear-gradient(135deg, #00e676, #00bfa5);
+}
+
+.status-card.offline {
+  background: linear-gradient(135deg, #ff3d00, #dd2c00);
+}
+
+.icon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  animation: pulse 1.2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
